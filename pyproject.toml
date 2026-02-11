@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pynest"
+version = "0.1.0"
+description = "Python reimplementation of Deepnest nesting engine with Tkinter playground"
+authors = [
+  {name = "Skanda"}
+]
+requires-python = ">=3.10"
+readme = "README.md"
+license = {text = "MIT"}
+keywords = ["nesting", "cnc", "laser", "layout", "optimization"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+
+dependencies = [
+  "typing-extensions>=4.0",
+]
+
+[project.optional-dependencies]
+ dev = [
+   "pytest>=7.0",
+ ]
+
+[tool.setuptools.packages.find]
+where = ["."]

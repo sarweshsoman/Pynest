@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <!-- Simple cloud shape using arcs -->
+  <path d="
+    M 40 120
+    A 25 25 0 0 1 70 95
+    A 22 22 0 0 1 105 90
+    A 26 26 0 0 1 140 105
+    A 24 24 0 0 1 155 135
+    H 50
+    A 20 20 0 0 1 40 120
+    Z
+  "
+    stroke="black" fill="none" stroke-width="1" />
+</svg>
