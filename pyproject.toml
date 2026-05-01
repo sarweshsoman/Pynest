@@ -23,6 +23,11 @@ dependencies = [
   "typing-extensions>=4.0",
 ]
 
+[project.urls]
+Homepage = "https://github.com/sarweshsoman/Pynest"
+Repository = "https://github.com/sarweshsoman/Pynest"
+Issues = "https://github.com/sarweshsoman/Pynest/issues"
+
 [project.optional-dependencies]
  dev = [
    "pytest>=7.0",

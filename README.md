@@ -22,8 +22,8 @@ A Python reimplementation of the Deepnest nesting engine for optimal 2D part lay
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/pynest.git
-cd pynest
+git clone https://github.com/sarweshsoman/Pynest.git
+cd Pynest
 
 # Create and activate virtual environment
 python -m venv .venv
@@ -407,4 +407,6 @@ Inspired by [Deepnest](https://github.com/Jack000/Deepnest), a powerful nesting 
 
 ## Support
 
-For issues, questions, or contributions, please open an issue on GitHub.
+For issues, questions, or contributions, please open an issue on GitHub:
+
+- https://github.com/sarweshsoman/Pynest/issues
